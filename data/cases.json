@@ -1,0 +1,671 @@
+{
+ "name": "awesome-seedream-prompts",
+ "model": "ByteDance Seedream 5.5 / 5.0",
+ "updated_at": "2026-12-21",
+ "count": 14,
+ "sources": [
+  {
+   "id": "hero",
+   "repo": "nj4naiem992lmr/seedream5.0-seedream-5.0-prompts",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "84-star Seedream 5.0 prompts"
+  },
+  {
+   "id": "liteja",
+   "repo": "wonzgeo6apai/seedream-5-0-lite-prompts-ja",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Seedream 5.0 Lite tested recipes (JA)"
+  },
+  {
+   "id": "prode",
+   "repo": "acjzr1b/seedream-5-0-pro-prompts-de",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Seedream 5.0 Pro tested recipes (DE)"
+  },
+  {
+   "id": "v4",
+   "repo": "apimartdq8cgx3/seedream-4.0-prompts",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Seedream 4.0 prompts"
+  },
+  {
+   "id": "liteja2",
+   "repo": "apimartebwvmfo4/seedream-5.0-lite-prompts-ja",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Seedream 5.0 Lite recipes (JA)"
+  }
+ ],
+ "source_counts": {
+  "hero": {
+   "full": 9,
+   "link-only": 0
+  },
+  "v4": {
+   "full": 1,
+   "link-only": 0
+  },
+  "prode": {
+   "full": 1,
+   "link-only": 0
+  },
+  "liteja": {
+   "full": 2,
+   "link-only": 0
+  },
+  "liteja2": {
+   "full": 1,
+   "link-only": 0
+  }
+ },
+ "cases": [
+  {
+   "id": "03918635d9",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:09c144392515768f",
+    "t:3c5498dc35dba253",
+    "t:6f1bbc6b82b593a0",
+    "t:91a55b1f185fe8d2",
+    "t:a6c16b8d55e14638",
+    "t:d31c859d998d3ee6"
+   ],
+   "mode": "full",
+   "prompt": "Editorial fashion portrait of a model in an oversized ivory wool coat, seamless light grey studio backdrop, crisp high key lighting, medium format detail, calm expression",
+   "source": {
+    "id": "hero",
+    "repo": "nj4naiem992lmr/seedream5.0-seedream-5.0-prompts",
+    "url": "https://github.com/nj4naiem992lmr/seedream5.0-seedream-5.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "05-fashion-editorial-studio",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": "3:4",
+   "category": "人像 / 角色",
+   "also_in": [
+    {
+     "source": "liteja",
+     "url": "https://github.com/wonzgeo6apai/seedream-5-0-lite-prompts-ja/blob/main/prompts.json"
+    },
+    {
+     "source": "liteja2",
+     "url": "https://github.com/apimartebwvmfo4/seedream-5.0-lite-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "prode",
+     "url": "https://github.com/acjzr1b/seedream-5-0-pro-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "v4",
+     "url": "https://github.com/apimartdq8cgx3/seedream-4.0-prompts/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "066a76cc65",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:036e01344ac24280",
+    "t:3375e1cc4324f9a5",
+    "t:3421c1747dc3387e",
+    "t:5a5e01912cada6ee",
+    "t:8ba96e02058a4d1c",
+    "t:ab3b33ec0f5cf28d"
+   ],
+   "mode": "full",
+   "prompt": "Minimalist concrete villa on a cliff at dusk, warm interior light, infinity pool reflecting a violet sky, architectural photography, 24mm perspective, ultra sharp",
+   "source": {
+    "id": "hero",
+    "repo": "nj4naiem992lmr/seedream5.0-seedream-5.0-prompts",
+    "url": "https://github.com/nj4naiem992lmr/seedream5.0-seedream-5.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "04-architectural-dusk",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": "16:9",
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "liteja",
+     "url": "https://github.com/wonzgeo6apai/seedream-5-0-lite-prompts-ja/blob/main/prompts.json"
+    },
+    {
+     "source": "liteja2",
+     "url": "https://github.com/apimartebwvmfo4/seedream-5.0-lite-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "prode",
+     "url": "https://github.com/acjzr1b/seedream-5-0-pro-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "v4",
+     "url": "https://github.com/apimartdq8cgx3/seedream-4.0-prompts/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "0988b93125",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f17111b13cd39706",
+    "t:0f028015fb77d286",
+    "t:95e757e217e1190e",
+    "t:aa03212257ba5ed0",
+    "t:cf3927e3a71319e6",
+    "t:ee767fccf5c80550"
+   ],
+   "mode": "full",
+   "prompt": "Layered paper cut illustration of a mountain lake at sunrise, five depth layers, soft pastel palette, subtle drop shadows, art print composition, clean vector edges",
+   "source": {
+    "id": "hero",
+    "repo": "nj4naiem992lmr/seedream5.0-seedream-5.0-prompts",
+    "url": "https://github.com/nj4naiem992lmr/seedream5.0-seedream-5.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "06-illustration-layered-paper",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": "1:1",
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "liteja",
+     "url": "https://github.com/wonzgeo6apai/seedream-5-0-lite-prompts-ja/blob/main/prompts.json"
+    },
+    {
+     "source": "liteja2",
+     "url": "https://github.com/apimartebwvmfo4/seedream-5.0-lite-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "prode",
+     "url": "https://github.com/acjzr1b/seedream-5-0-pro-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "v4",
+     "url": "https://github.com/apimartdq8cgx3/seedream-4.0-prompts/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "2bf3901560",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:07338ba89d99fb02",
+    "t:2d764c4e968dafd6"
+   ],
+   "mode": "full",
+   "prompt": "import os, time, requests\n\nBASE = \"https://api.apimart.ai/v1\"\nHEADERS = {\"Authorization\": f\"Bearer {os.environ['APIMART_API_KEY']}\", \"Content-Type\": \"application/json\"}\n\ncreated = requests.post(f\"{BASE}/images/generations\", headers=HEADERS, timeout=60, json={\n    \"model\": \"seedream-4-0\", \"prompt\": \"A bamboo forest at sunrise, slow push-in\",\n}).json()\ntask_id = created[\"data\"][\"id\"]\n\nwhile True:\n    task = requests.get(f\"{BASE}/tasks/{task_id}\", headers=HEADERS, timeout=60).json()[\"data\"]\n    if task[\"status\"] in (\"completed\", \"failed\"):\n        break\n    time.sleep(5)\nprint(task.get(\"cost\"), task[\"result\"][\"images\"][0][\"url\"])",
+   "source": {
+    "id": "v4",
+    "repo": "apimartdq8cgx3/seedream-4.0-prompts",
+    "url": "https://github.com/apimartdq8cgx3/seedream-4.0-prompts/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Quickstart",
+   "title_zh": "Quickstart",
+   "original_url": "https://api.apimart.ai/v1/images/generations",
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "3939c2d5a3",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:545ec616915d7945",
+    "t:03f9ec5101518173",
+    "t:430e46dd6d2647ee",
+    "t:5bbf8db9afeefafb",
+    "t:85019484a876ec68",
+    "t:ccb150a6a32a1be1"
+   ],
+   "mode": "full",
+   "prompt": "Flat vector dashboard panel showing three gauge dials and abstract latency curves, muted blue and sand palette, generous white space, crisp geometric cards, no placeholder text",
+   "source": {
+    "id": "hero",
+    "repo": "nj4naiem992lmr/seedream5.0-seedream-5.0-prompts",
+    "url": "https://github.com/nj4naiem992lmr/seedream5.0-seedream-5.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "07-infographic-dashboard",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": "16:9",
+   "category": "海报 / 设计",
+   "also_in": [
+    {
+     "source": "liteja",
+     "url": "https://github.com/wonzgeo6apai/seedream-5-0-lite-prompts-ja/blob/main/prompts.json"
+    },
+    {
+     "source": "liteja2",
+     "url": "https://github.com/apimartebwvmfo4/seedream-5.0-lite-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "prode",
+     "url": "https://github.com/acjzr1b/seedream-5-0-pro-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "v4",
+     "url": "https://github.com/apimartdq8cgx3/seedream-4.0-prompts/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "3d3a22cb44",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:9417513ffe755f3a",
+    "t:2a16e165f2f77c17"
+   ],
+   "mode": "full",
+   "prompt": "curl --request POST --url https://api.apimart.ai/v1/images/generations \\\n  --header \"Authorization: Bearer $APIMART_API_KEY\" --header 'Content-Type: application/json' \\\n  -d '{\"model\":\"seedream-5-0-pro\",\"prompt\":\"<paste a prompt>\",\"size\":\"1:1\",\"resolution\":\"1K\"}'",
+   "source": {
+    "id": "prode",
+    "repo": "acjzr1b/seedream-5-0-pro-prompts-de",
+    "url": "https://github.com/acjzr1b/seedream-5-0-pro-prompts-de/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Run a recipe yourself",
+   "title_zh": "Run a recipe yourself",
+   "original_url": "https://api.apimart.ai/v1/images/generations",
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "6072fd12dd",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:90fdab43cee16103",
+    "t:5ffa9b1da41792cb",
+    "t:9ba9a9e90933a2dc"
+   ],
+   "mode": "full",
+   "prompt": "README.md              gallery, prompt structure and FAQ\nPROMPTS.md             every recipe in one table\ndata/prompts.json      machine-readable recipes with per-unit cost\nexamples/run_recipes.py  batch runner (dry-run safe for CI)\ntools/check_links.py   attribution guard\nassets/                example renders via the APIMart image API (JPEG)",
+   "source": {
+    "id": "liteja",
+    "repo": "wonzgeo6apai/seedream-5-0-lite-prompts-ja",
+    "url": "https://github.com/wonzgeo6apai/seedream-5-0-lite-prompts-ja/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Repository map",
+   "title_zh": "Repository map",
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "prode",
+     "url": "https://github.com/acjzr1b/seedream-5-0-pro-prompts-de/blob/main/README.md"
+    }
+   ]
+  },
+  {
+   "id": "8ce66d53fb",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:100158c28666b9f3",
+    "t:d20d2b019cdb9eaf"
+   ],
+   "mode": "full",
+   "prompt": "curl --request POST --url https://api.apimart.ai/v1/images/generations \\\n  --header \"Authorization: Bearer $APIMART_API_KEY\" --header 'Content-Type: application/json' \\\n  -d '{\"model\":\"seedream-5-0-lite\",\"prompt\":\"<paste a prompt>\",\"size\":\"1:1\",\"resolution\":\"1K\"}'",
+   "source": {
+    "id": "liteja",
+    "repo": "wonzgeo6apai/seedream-5-0-lite-prompts-ja",
+    "url": "https://github.com/wonzgeo6apai/seedream-5-0-lite-prompts-ja/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Run a recipe yourself",
+   "title_zh": "Run a recipe yourself",
+   "original_url": "https://api.apimart.ai/v1/images/generations",
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "a2daf77423",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:e4148376881daf27",
+    "t:839509b2d64238c8"
+   ],
+   "mode": "full",
+   "prompt": "import os, time, requests\n\nBASE = \"https://api.apimart.ai/v1\"\nHEADERS = {\"Authorization\": f\"Bearer {os.environ['APIMART_API_KEY']}\", \"Content-Type\": \"application/json\"}\n\ncreated = requests.post(f\"{BASE}/images/generations\", headers=HEADERS, timeout=60, json={\n    \"model\": \"seedream-5-0-lite\", \"prompt\": \"A bamboo forest at sunrise, slow push-in\",\n}).json()\ntask_id = created[\"data\"][\"id\"]\n\nwhile True:\n    task = requests.get(f\"{BASE}/tasks/{task_id}\", headers=HEADERS, timeout=60).json()[\"data\"]\n    if task[\"status\"] in (\"completed\", \"failed\"):\n        break\n    time.sleep(5)\nprint(task.get(\"cost\"), task[\"result\"][\"images\"][0][\"url\"])",
+   "source": {
+    "id": "liteja2",
+    "repo": "apimartebwvmfo4/seedream-5.0-lite-prompts-ja",
+    "url": "https://github.com/apimartebwvmfo4/seedream-5.0-lite-prompts-ja/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Quickstart",
+   "title_zh": "Quickstart",
+   "original_url": "https://api.apimart.ai/v1/images/generations",
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "ab8954fefa",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:3599581fe294b087",
+    "t:6a1cafb1e2dadcef",
+    "t:983b8f78a757292d",
+    "t:aa1d84ed7ad59601",
+    "t:d78bac5ce50b1d31",
+    "t:e9536de864c1c11c"
+   ],
+   "mode": "full",
+   "prompt": "Rain soaked Kyoto alley at night, paper lantern reflections on wet stone, a lone figure with a transparent umbrella walking away, cinematic 35mm still, shallow depth of field, film grain",
+   "source": {
+    "id": "hero",
+    "repo": "nj4naiem992lmr/seedream5.0-seedream-5.0-prompts",
+    "url": "https://github.com/nj4naiem992lmr/seedream5.0-seedream-5.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "03-cinematic-street-rain",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": "16:9",
+   "category": "电影 / 剧情",
+   "also_in": [
+    {
+     "source": "liteja",
+     "url": "https://github.com/wonzgeo6apai/seedream-5-0-lite-prompts-ja/blob/main/prompts.json"
+    },
+    {
+     "source": "liteja2",
+     "url": "https://github.com/apimartebwvmfo4/seedream-5.0-lite-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "prode",
+     "url": "https://github.com/acjzr1b/seedream-5-0-pro-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "v4",
+     "url": "https://github.com/apimartdq8cgx3/seedream-4.0-prompts/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "b412314d1e",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f22138b1b0df0e5e",
+    "t:8fac71a33ed7c3d8",
+    "t:9e6ff9df554e4656",
+    "t:b4a7dd14da2887cf",
+    "t:d01a6cbe75ff4def",
+    "t:db16b043b9067c9a"
+   ],
+   "mode": "full",
+   "prompt": "Studio hero shot of a frosted glass perfume bottle on a wet black stone slab, single softbox from the left, faint mist, deep charcoal background, crisp label text, commercial product photography",
+   "source": {
+    "id": "hero",
+    "repo": "nj4naiem992lmr/seedream5.0-seedream-5.0-prompts",
+    "url": "https://github.com/nj4naiem992lmr/seedream5.0-seedream-5.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "01-product-hero-perfume",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": "1:1",
+   "category": "广告 / 商业",
+   "also_in": [
+    {
+     "source": "liteja",
+     "url": "https://github.com/wonzgeo6apai/seedream-5-0-lite-prompts-ja/blob/main/prompts.json"
+    },
+    {
+     "source": "liteja2",
+     "url": "https://github.com/apimartebwvmfo4/seedream-5.0-lite-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "prode",
+     "url": "https://github.com/acjzr1b/seedream-5-0-pro-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "v4",
+     "url": "https://github.com/apimartdq8cgx3/seedream-4.0-prompts/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "b9c541c37b",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:856232136f5e7867",
+    "t:04234165eb5d4ac6",
+    "t:27705a28cca3a07f",
+    "t:6a2127aec47707c8",
+    "t:8da718acd93b9765",
+    "t:8e0ce084703a3e70"
+   ],
+   "mode": "full",
+   "prompt": "Overhead flat lay of a spicy miso ramen bowl with soft boiled egg, nori and scallions, dark ceramic table, chopsticks resting on the rim, natural window light, editorial food photography",
+   "source": {
+    "id": "hero",
+    "repo": "nj4naiem992lmr/seedream5.0-seedream-5.0-prompts",
+    "url": "https://github.com/nj4naiem992lmr/seedream5.0-seedream-5.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "02-food-overhead-ramen",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": "4:3",
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "liteja",
+     "url": "https://github.com/wonzgeo6apai/seedream-5-0-lite-prompts-ja/blob/main/prompts.json"
+    },
+    {
+     "source": "liteja2",
+     "url": "https://github.com/apimartebwvmfo4/seedream-5.0-lite-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "prode",
+     "url": "https://github.com/acjzr1b/seedream-5-0-pro-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "v4",
+     "url": "https://github.com/apimartdq8cgx3/seedream-4.0-prompts/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "bc9732440b",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:fb3627cb3058182b",
+    "t:71e4ebaa4d9e00bf"
+   ],
+   "mode": "full",
+   "prompt": "import os, time, requests\n\nBASE = \"https://api.apimart.ai/v1\"\nHEADERS = {\"Authorization\": f\"Bearer {os.environ['APIMART_API_KEY']}\", \"Content-Type\": \"application/json\"}\n\ncreated = requests.post(f\"{BASE}/images/generations\", headers=HEADERS, timeout=60, json={\n    \"model\": \"seedream-5-0-pro\", \"prompt\": \"A bamboo forest at sunrise, slow push-in\",\n}).json()\ntask_id = created[\"data\"][\"id\"]\n\nwhile True:\n    task = requests.get(f\"{BASE}/tasks/{task_id}\", headers=HEADERS, timeout=60).json()[\"data\"]\n    if task[\"status\"] in (\"completed\", \"failed\"):\n        break\n    time.sleep(5)\nprint(task.get(\"cost\"), task[\"result\"][\"images\"][0][\"url\"])",
+   "source": {
+    "id": "hero",
+    "repo": "nj4naiem992lmr/seedream5.0-seedream-5.0-prompts",
+    "url": "https://github.com/nj4naiem992lmr/seedream5.0-seedream-5.0-prompts/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Quickstart",
+   "title_zh": "Quickstart",
+   "original_url": "https://api.apimart.ai/v1/images/generations",
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "c588d34071",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:577e4369627db091",
+    "t:72878a3bc77d76d7",
+    "t:92057018c220511c",
+    "t:b28112a91955a005",
+    "t:d09a7068b8bd7bf1",
+    "t:d10f1f01317f1aec"
+   ],
+   "mode": "full",
+   "prompt": "Macro photograph of a dew covered dandelion seed head against deep black background, focus stacked detail, iridescent droplets, studio lighting",
+   "source": {
+    "id": "hero",
+    "repo": "nj4naiem992lmr/seedream5.0-seedream-5.0-prompts",
+    "url": "https://github.com/nj4naiem992lmr/seedream5.0-seedream-5.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "08-macro-botanical-detail",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "ByteDance Seedream 5.5 / 5.0",
+   "duration": null,
+   "ratio": "3:2",
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "liteja",
+     "url": "https://github.com/wonzgeo6apai/seedream-5-0-lite-prompts-ja/blob/main/prompts.json"
+    },
+    {
+     "source": "liteja2",
+     "url": "https://github.com/apimartebwvmfo4/seedream-5.0-lite-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "prode",
+     "url": "https://github.com/acjzr1b/seedream-5-0-pro-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "v4",
+     "url": "https://github.com/apimartdq8cgx3/seedream-4.0-prompts/blob/main/data/prompts.json"
+    }
+   ]
+  }
+ ]
+}

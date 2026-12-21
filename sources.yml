@@ -1,0 +1,43 @@
+# Upstream sources for the ByteDance Seedream 5.5 / 5.0 prompt collection.
+# mode: full = prompts included; link-only = link/context only; skip = disabled
+# parser: auto = universal structure detector
+
+- id: hero
+  repo: nj4naiem992lmr/seedream5.0-seedream-5.0-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 84-star Seedream 5.0 prompts
+
+- id: liteja
+  repo: wonzgeo6apai/seedream-5-0-lite-prompts-ja
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Seedream 5.0 Lite tested recipes (JA)
+
+- id: prode
+  repo: acjzr1b/seedream-5-0-pro-prompts-de
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Seedream 5.0 Pro tested recipes (DE)
+
+- id: v4
+  repo: apimartdq8cgx3/seedream-4.0-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Seedream 4.0 prompts
+
+- id: liteja2
+  repo: apimartebwvmfo4/seedream-5.0-lite-prompts-ja
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Seedream 5.0 Lite recipes (JA)

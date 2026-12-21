@@ -1,0 +1,31 @@
+{
+ "added": 6,
+ "total": 14,
+ "sources": {
+  "hero": {
+   "status": "ok",
+   "parsed": 9,
+   "mode": "full"
+  },
+  "liteja": {
+   "status": "ok",
+   "parsed": 10,
+   "mode": "full"
+  },
+  "prode": {
+   "status": "ok",
+   "parsed": 10,
+   "mode": "full"
+  },
+  "v4": {
+   "status": "ok",
+   "parsed": 9,
+   "mode": "full"
+  },
+  "liteja2": {
+   "status": "ok",
+   "parsed": 9,
+   "mode": "full"
+  }
+ }
+}

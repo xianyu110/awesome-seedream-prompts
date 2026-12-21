@@ -1,0 +1,5 @@
+.cache/
+.sync-summary
+__pycache__/
+*.pyc
+.DS_Store
